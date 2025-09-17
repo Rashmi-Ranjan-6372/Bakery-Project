@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- Header Part -->
+
+    <header>
+        <nav class="navbar container">
+            <div class="logo">
+                <a href="#" class="logo-txt">
+                    Bake<span>rY</span></a>
+            </div>
+            <ul class="navlist" id="navlist">
+                <li><a href="#" class="navlinks" id="home">Home</a></li>
+                <li><a href="#" class="navlinks" id="about">About</a></li>
+                <li><a href="#" class="navlinks" id="menu">Menu</a></li>
+                <li><a href="#" class="navlinks" id="resturant">Resturant</a></li>
+                <li><a href="#" class="navlinks" id="order">Order</a></li>
+                <li><a href="#" class="navlinks" id="contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" class="icons-link"><i class="fa-solid fa-user"></i></a>
+                <a href="#" class="icons-link"><i class="fa-solid fa-cart-shopping"></i></a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <div class="burger"></div>
+                <div class="burger"></div>
+                <div class="burger"></div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- Section Part -->
+
+
+    <main>
+
+        <!-- Main-Section -->
+
+        <section class="main-section container mint-glow" id="main">
+            <div class="content">
+                <div class="watch">
+                    <a href="" class="icons-link"><i class="fa-solid fa-play"></i></a>
+                    <h3>Watch Now</h3>
+                </div>
+                <h1>The Perfect Baked Cake Everyday !</h1>
+                <p>A cozy bakery offering freshly baked bread, pastries, and cakes made with love and the finest
+                    ingredients. Perfect for a quick treat or special occasions!</p>
+                <div class="button-container">
+                    <button>Read More</button>
+                    <button>Order Now</button>
+                </div>
+            </div>
+            <div class="image-container">
+                <img src="images/cake.png" alt="">
+            </div>
+        </section>
+
+        <!-- Store section -->
+
+        <section class="store-section container" id="welcome">
+            <div class="column-container">
+                <h2>Welcome To Our Store</h2>
+                <p class="welcome">Welcome to our bakery, where the aroma of fresh bread and pastries fills the air.
+                    Indulge in
+                    handcrafted treats made with love and quality ingredients!</p>
+                <div class="card-container">
+                    <div class="card" data-type="category">
+                        <img src="images/pastery.png">
+                        <h3>Pastry</h3>
+                    </div>
+                    <div class="card" data-type="category">
+                        <img src="images/cookie.png">
+                        <h3>Cookie</h3>
+                    </div>
+                    <div class="card" data-type="category">
+                        <img src="images/sandwich.png">
+                        <h3>Sandwich</h3>
+                    </div>
+                    <div class="card" data-type="category">
+                        <img src="images/bread.png">
+                        <h3>Bread</h3>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+
+        <section class="store-section container" id="about_page">
+            <div class="row-container">
+                <div class="image-container">
+                    <img src="images/cupcake.jpg">
+                </div>
+                <div class="content">
+                    <h2>About Bakery</h2>
+                    <p>Bakery is a delightful place where freshly baked goods are crafted with care and skill. From
+                        warm, crusty bread and flaky pastries to indulgent cakes and cookies, bakeries are cherished for
+                        their comforting aromas and handcrafted treats. Often serving as a community hub, bakeries
+                        provide a cozy space for people to enjoy delicious baked goods, whether for everyday enjoyment
+                        or special celebrations.</p>
+                    <p> Many bakeries take pride in using high-quality ingredients, traditional recipes, and innovative
+                        techniques to deliver memorable flavors in every bite.</p>
+                    <button>Read More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Food -->
+
+        <section class="store-section container" id="featured_food">
+            <div class="column-container">
+                <h2>Our Featured Food</h2>
+                <p>Our featured food highlights the finest delights from our bakery, crafted with premium ingredients
+                    and passion. </p>
+                <div class="card-container">
+                    <div class="card" data-type="item">
+                        <div class="image-part">
+                            <img src="images/birthday cake.jpg">
+                        </div>
+                        <div class="detail">
+                            <h4>Birthday Cake</h4>
+                            <h4>$15.00</h4>
+                        </div>
+
+                    </div>
+                    <div class="card" data-type="item">
+                        <div class="image-part">
+                            <img src="images/muffins.jpg">
+                        </div>
+                        <div class="detail">
+
+                            <h4>Muffins</h4>
+                            <h4>$7.00</h4>
+                        </div>
+
+                    </div>
+                    <div class="card" data-type="item">
+                        <div class="image-part">
+                            <img src="images/waffles.jpg">
+                        </div>
+                        <div class="detail">
+                            <h4>Waffles</h4>
+                            <h4>$10.00</h4>
+                        </div>
+
+                    </div>
+                    <div class="card" data-type="item">
+                        <div class="image-part">
+                            <img src="images/pancake.jpg">
+                        </div>
+                        <div class="detail">
+                            <h4>Pancake</h4>
+                            <h4>$13.00</h4>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="card-container">
+
+                    <div class="card" data-type="item">
+                        <div class="image-part">
+                            <img src="images/piece cake.jpg">
+                        </div>
+                        <div class="detail">
+                            <h4>Piece Cake</h4>
+                            <h4>$15.00</h4>
+                        </div>
+
+                    </div>
+                    <div class="card" data-type="item">
+                        <div class="image-part">
+                            <img src="images/cookies (1).jpg">
+                        </div>
+                        <div class="detail">
+                            <h4>Chocolate Cookies</h4>
+                            <h4>$15.00</h4>
+                        </div>
+
+                    </div>
+                    <div class="card" data-type="item">
+                        <div class="image-part">
+                            <img src="images/raspberry cake.jpg">
+                        </div>
+                        <div class="detail">
+                            <h4>Raspberry Cake</h4>
+                            <h4>$20.00<h4>
+                        </div>
+                    </div>
+                    <div class="card" data-type="item">
+                        <div class="image-part">
+                            <img src="images/donut.jpg">
+                        </div>
+                        <div class="detail">
+                            <h4>Donut</h4>
+                            <h4>$7.00</h4>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- App Section -->
+
+
+        <section class="store-section container" id="app">
+            <div class="row-container">
+                <div class="content">
+                    <h2>App Is Soon<br>On Play Store !</h2>
+                    <p>"Delightful treats at your fingertips! Explore our bakery app for freshly baked goods,
+                        personalized orders, and seamless delivery."</p>
+                    <div class="app-img">
+                        <img src="images/app store.png">
+                        <img src="images/play store.png">
+                    </div>
+                </div>
+                <div class="image-container">
+                    <img src="images/bakery app.png">
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Food Section -->
+
+        <section class="store-section container" id="best_food">
+            <div class="row-container">
+                <div class="image-container">
+                    <img src="images/creamy pancake.png">
+                </div>
+                <div class="content">
+                    <h2>Best Sell<br>Food In This Week!</h2>
+                    <div class="rating">
+                        <h4>$20.00</h4>
+                        <img src="images/five star.png">
+                    </div>
+                    <p>"Indulge in our top-selling delights this week! Try our rich chocolate truffle cake, flaky almond
+                        croissants, and freshly baked sourdough bread. Taste the magic that keeps everyone coming back
+                        for more!"</p>
+                    <button>Buy Now</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- News Letter Section -->
+         
+
+        <section class="store-section container" id="news_letter">
+            <div class="column-container">
+                <h2>Subscribe Our Newslatter</h2>
+                <p>"Stay updated on our latest bakes and exclusive offers! Subscribe to our newsletter for sweet
+                    surprises delivered to your inbox."</p>
+                <form class="form-container">
+                    <input type="email" name="email" id="email" autocomplete="off" placeholder="Email Address Here">
+                    <input type="submit" value="Subscribe" class="form-button">
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer Part -->
+
+
+    <footer>
+        <div class="column-container container" id="footer_part">
+            <div class="card-container">
+                <div class="column">
+                    <div class="logo">
+                        <a href="#" class="logo-txt">
+                            Bake<span>rY</span></a>
+                    </div>
+                    <p data-type="media-txt">"Bringing joy through freshly baked goodness! Our bakery offers a delightful range of breads,
+                        cakes,
+                        and pastries made with love."</p>
+                    <div class="icons">
+                        <a href="#" class="icons-link">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+                        <a href="#" class="icons-link">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                        <a href="#" class="icons-link">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="icons-link">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="column">
+                    <h4>Resourses</h4>
+                    <ul class="footer-list">
+                        <li>
+                            <a href="#" class="footer-links">Resource</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">Contact Us</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">FAQ</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">Email Support</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">API Documention </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="column">
+                    <h4>Menu</h4>
+                    <ul class="footer-list">
+                        <li>
+                            <a href="#" class="footer-links">Cup Cake</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">Cookies</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">Sandwich</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">Bread</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">Biscuits</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">Raspberry cake</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="column">
+                    <h4>Services</h4>
+                    <ul class="footer-list">
+                        <li>
+                            <a href="#" class="footer-links">Home Delivery</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">Office Delivery</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">Events</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">Birthday</a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer-links">Resturant</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="column">
+                    <h4>Contact</h4>
+                    <ul class="footer-list">
+                        <li>
+                            <a href="#" class="icons-link" >
+                                <i class="fa-solid fa-location-dot"></i>
+                            </a>
+                            <a href="#" class="footer-links">
+                                Kalinga Nagar, Bhubaneswar</a>
+                        </li>
+                        <li>
+                            <a href="#" class="icons-link">
+                                <i class="fa-solid fa-phone"></i>
+                            </a>
+                            <a href="#" class="footer-links">
+                                +91637 2976 078</a>
+                        </li>
+                        <li>
+                            <a href="#" class="icons-link">
+                                <i class="fa-solid fa-envelope"></i>
+                            </a>
+                            <a href="#" class="footer-links">
+                                bakery@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
